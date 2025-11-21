@@ -1,0 +1,73 @@
+.name-color{
+    color: white;
+}
+.button-home1{
+    background-color: #4F714A;
+    color: white;
+}
+.button-home1:hover{
+    color: #4F714A;
+    border: 1px solid #4F714A;
+}
+.button-home2{
+    border: 1px solid white;
+    color: white;
+}
+.button-home2:hover{
+    background-color: white;
+}
+.home{
+    background-color: #F38611;
+}
+.services{
+    color: #F38611;
+}
+.col-services{
+    background-color: #DDDDDD;
+}
+.services-link{
+    color: #4F714A;
+}
+.col{
+    margin-left: 80px;
+}
+.edu-work{
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 20px;
+}
+.edu-icon{
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background-color: #4F714A;
+    color: #F38611;
+    margin-left: auto;
+    margin-right: auto;
+}
+.message{
+    margin: 0 0 0 15px;
+}
+.footer{
+    background-color: #4F714A;
+    color: #F38611;
+}
+.projects{
+    background-color: #DDDDDD;
+    color: #4F714A;
+}
+.neon-text {
+    font-size: 4rem;
+    color: #fff;
+    text-shadow: 0 0 5px #ff005e, 0 0 10px #ff005e, 0 0 20px #ff005e, 0 0 40px #ff005e, 0 0 80px #ff005e;
+    animation: glow 1.5s infinite alternate;
+}
+
+@keyframes glow {
+    0% {
+        text-shadow: 0 0 5px #ff005e, 0 0 10px #ff005e, 0 0 20px #ff005e, 0 0 40px #ff005e, 0 0 80px #ff005e;
+    }
+    100% {
+        text-shadow: 0 0 10px #00d4ff, 0 0 20px #00d4ff, 0 0 40px #00d4ff, 0 0 80px #00d4ff, 0 0 160px #00d4ff;
+    }
+}
