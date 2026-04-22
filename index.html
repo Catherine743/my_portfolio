@@ -77,8 +77,8 @@
 
     <div class="col-md-4" data-aos="zoom-in">
       <div class="card-modern text-center">
-        <i class="fa-solid fa-mobile-screen fa-2x mb-3"></i>
-        <h4>App Design</h4>
+        <i class="fa-solid fa-server fa-2x mb-3"></i>
+        <h4>API Integration</h4>
       </div>
     </div>
   </div>
@@ -89,26 +89,48 @@
   <h2 class="section-title" data-aos="fade-up">My <span class="highlight">Projects</span></h2>
 
   <div class="row g-4 mt-4">
-    <div class="col-md-4" data-aos="fade-right">
-      <div class="card-modern">
-        <img src="./images/Hotel-Bookings.png" class="w-100 project-img">
-        <h5 class="mt-3">Hotel UI</h5>
-      </div>
-    </div>
-
     <div class="col-md-4" data-aos="fade-up">
       <div class="card-modern">
         <img src="./images/Plant-Card.png" class="w-100 project-img">
-        <h5 class="mt-3">Plant UI</h5>
+        <h5 class="mt-3">Plant UI using HTML,CSS</h5>
       </div>
     </div>
 
     <div class="col-md-4" data-aos="fade-left">
       <div class="card-modern">
         <img src="./images/Shoe-Card.png" class="w-100 project-img">
-        <h5 class="mt-3">Shoe UI</h5>
+        <h5 class="mt-3">Shoe UI using HTML,CSS</h5>
       </div>
     </div>
+
+    <div class="col-md-4" data-aos="fade-right">
+      <div class="card-modern">
+        <img src="./images/TODO.png" class="w-100 project-img">
+        <h5 class="mt-3">Todo UI using Tailwind CSS</h5>
+      </div>
+    </div>
+
+    <div class="col-md-4" data-aos="fade-up">
+      <div class="card-modern">
+        <img src="./images/Social_Media.png" class="w-100 project-img">
+        <h5 class="mt-3">Social Media UI using Tailwind CSS</h5>
+      </div>
+    </div>
+    
+    <div class="col-md-4" data-aos="fade-up">
+      <div class="card-modern">
+        <img src="./images/Counter_App.png" class="w-100 project-img">
+        <h5 class="mt-3">Counter App using React</h5>
+      </div>
+    </div>
+    
+    <div class="col-md-4" data-aos="fade-up">
+      <div class="card-modern">
+        <img src="./images/Weather_App.png" class="w-100 project-img">
+        <h5 class="mt-3">Weather App using React</h5>
+      </div>
+    </div>
+
   </div>
 </section>
 
@@ -201,28 +223,36 @@ const viewProjectBtn = document.getElementById('viewProjectBtn');
 let currentProjectLink = '';
 
 const projectData = {
-  'Plant UI using HTML,Bootstrap': {
-    description: 'An elegant plant care application UI that helps users track their plants, set reminders for watering, and learn about different plant species.',
+  'Plant UI using HTML,CSS': {
+    description: 'A modern plant interface',
     image: './images/Plant-Card.png',
-    link: 'https://plant-ui.vercel.app'
+    link: 'https://plant-card-two.vercel.app/'
   },
-  'Shoe UI using HTML,Bootstrap': {
-    description: 'A stylish e-commerce shoe interface with advanced filtering, product galleries, and a smooth shopping experience.',
+  'Shoe UI using HTML,CSS': {
+    description: 'A stylish e-commerce shoe interface',
     image: './images/Shoe-Card.png',
-    link: 'https://tw-social-media.vercel.app/'
+    link: 'https://shoes-card.vercel.app/'
   },
-  'Todo UI using Tailwind': {
-    description: 'A stylish e-commerce shoe interface with advanced filtering, product galleries, and a smooth shopping experience.',
+  'Todo UI using Tailwind CSS': {
+    description: 'A clean and modern todo application UI built with Tailwind CSS, featuring a responsive design and smooth user experience.',
     image: './images/TODO.png',
     link: 'https://todo-style.vercel.app/'
   },
-  'Social Media UI using Tailwind': {
-    description: 'A stylish e-commerce shoe interface with advanced filtering, product galleries, and a smooth shopping experience.',
+  'Social Media UI using Tailwind CSS': {
+    description: 'A stylish social media interface with advanced filtering, product galleries, and a smooth user experience.',
     image: './images/social_Media.png',
     link: 'https://tw-social-media.vercel.app/'
+  },
+  'Counter App using React': {
+    description: 'A simple yet effective counter application built with React, demonstrating state management and component-based architecture.',
+    image: './images/Counter_App.png',
+    link: 'https://counter-app-xi-bice.vercel.app/'
+  },
+  'Weather App using React': {
+    description: 'A responsive weather application built with React, featuring real-time data integration and a clean user interface.',
+    image: './images/Weather_App.png',
+    link: 'https://weather-navy-alpha-22.vercel.app/'
   }
-
-
 };
 
 projectCards.forEach(card => {
