@@ -132,12 +132,34 @@
   </div>
 </section>
 
+<!-- Modal -->
+<div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="projectModalLabel">Project Details</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <img id="modalImage" src="" alt="Project Image" class="img-fluid mb-3">
+        <h4 id="modalTitle"></h4>
+        <p id="modalDescription">This is a detailed description of the project. Here you can add more information about the technologies used, features implemented, and any other relevant details.</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary" id="viewProjectBtn">View Project</button>
+      </div>
+    </div>
+  </div>
+</div>
+
 <footer class="footer">
   <p>© 2026 Catherine</p>
 </footer>
 
 <!-- Scripts -->
 <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 <script>
 AOS.init();
 
@@ -167,6 +189,64 @@ function type() {
   setTimeout(type, isDeleting ? 50 : 100);
 }
 type();
+
+/* Project Modal */
+const projectCards = document.querySelectorAll('.card-modern');
+const modal = new bootstrap.Modal(document.getElementById('projectModal'));
+const modalImage = document.getElementById('modalImage');
+const modalTitle = document.getElementById('modalTitle');
+const modalDescription = document.getElementById('modalDescription');
+const viewProjectBtn = document.getElementById('viewProjectBtn');
+
+let currentProjectLink = '';
+
+const projectData = {
+  'Plant UI using HTML,Bootstrap': {
+    description: 'An elegant plant care application UI that helps users track their plants, set reminders for watering, and learn about different plant species.',
+    image: './images/Plant-Card.png',
+    link: 'https://plant-ui.vercel.app'
+  },
+  'Shoe UI using HTML,Bootstrap': {
+    description: 'A stylish e-commerce shoe interface with advanced filtering, product galleries, and a smooth shopping experience.',
+    image: './images/Shoe-Card.png',
+    link: 'https://tw-social-media.vercel.app/'
+  },
+  'Todo UI using Tailwind': {
+    description: 'A stylish e-commerce shoe interface with advanced filtering, product galleries, and a smooth shopping experience.',
+    image: './images/TODO.png',
+    link: 'https://todo-style.vercel.app/'
+  },
+  'Social Media UI using Tailwind': {
+    description: 'A stylish e-commerce shoe interface with advanced filtering, product galleries, and a smooth shopping experience.',
+    image: './images/social_Media.png',
+    link: 'https://tw-social-media.vercel.app/'
+  }
+
+
+};
+
+projectCards.forEach(card => {
+  card.style.cursor = 'pointer';
+  card.addEventListener('click', function() {
+    const title = this.querySelector('h5').textContent;
+    const project = projectData[title];
+    
+    if (project) {
+      modalImage.src = project.image;
+      modalTitle.textContent = title;
+      modalDescription.textContent = project.description;
+      currentProjectLink = project.link;
+      modal.show();
+    }
+  });
+});
+
+// View Project button click handler
+viewProjectBtn.addEventListener('click', function() {
+  if (currentProjectLink) {
+    window.open(currentProjectLink, '_blank');
+  }
+});
 </script>
 
 </body>
